@@ -2,6 +2,52 @@
   "schemaVersion": "1.0.0",
   "sourceName": "Funki_Delire",
   "mods": {
+    "the-first-precursors": {
+      "displayName": "Jak and Daxter: The First Precursors",
+      "description": "A brand-new adventure for Jak 1! Before the Precursor Legacy, Jak and Daxter follow strange carvings through 5 all-new custom levels: the Forgotten Valley, the Mountain, the Monastery, the Hidden City and more. A whole new story with choice-based dialogues, new bosses, new enemies, new light powers, remixed music and secret power cells. Fully translated in 20 languages. Starts from a new line in the title menu, the original game stays intact.",
+      "authors": [
+        "Funki Delire"
+      ],
+      "tags": [
+        "custom-map",
+        "gameplay-mod",
+        "power",
+        "model-replacement"
+      ],
+      "websiteUrl": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/The-First-Precursors",
+      "supportedGames": [
+        "jak1"
+      ],
+      "versions": [
+        {
+          "version": "1",
+          "publishedDate": "2026-12-12T12:00:00Z",
+          "supportedGames": [
+            "jak1"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/The-First-Precursors/releases/download/v1/windows-v1.zip"
+            },
+          "assetDownloadCounts": {
+            "windows": 0,
+            "linux": 0,
+            "macos": 0
+          }
+        }
+      ],
+      "coverArtUrl": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/The-First-Precursors/blob/main/MINIATURE.png?raw=true",
+      "thumbnailArtUrl": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/The-First-Precursors/blob/main/MINIATURE.png?raw=true",
+      "perGameConfig": {
+        "jak1": {
+          "releaseDate": "2026-12-12"
+        }
+      },
+      "externalLink": null
+    },
     "jak-4-story-mode": {
       "displayName": "Jak 4 Story Mode",
       "description": "JAK 4 STORY MODE - the unofficial sequel to Jak 3 ! A whole new story with special illustrated and voiced cutscenes, new custom levels and worlds (Jak 2's Haven City, Precursor archipelago, mist, jungle, volcano, space...), new bosses (the forge colossus...), Jak 4 missions, new powers, dynamic weather and much more. Version 3 : new adventure Jak 4: The Eco Legacy !",
