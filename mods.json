@@ -20,8 +20,8 @@
       ],
       "versions": [
         {
-          "version": "1",
-          "publishedDate": "2026-12-12T12:00:00Z",
+          "version": "1.1",
+          "publishedDate": "2026-12-12T13:00:00Z",
           "supportedGames": [
             "jak1"
           ],
@@ -30,7 +30,7 @@
             "shareVanillaSaves": false
           },
           "assets": {
-            "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/The-First-Precursors/releases/download/v1/windows-v1.zip"
+            "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/The-First-Precursors/releases/download/v1.1/windows-v1.1.zip"
             },
           "assetDownloadCounts": {
             "windows": 0,
