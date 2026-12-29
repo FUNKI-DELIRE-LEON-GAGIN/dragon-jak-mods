@@ -842,23 +842,6 @@
           "assetDownloadCounts": {
             "windows": 0
           }
-        },
-        {
-          "version": "1",
-          "publishedDate": "2026-12-29T01:00:00Z",
-          "supportedGames": [
-            "jakx"
-          ],
-          "settings": {
-            "decompConfigOverride": "",
-            "shareVanillaSaves": false
-          },
-          "assets": {
-            "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot/releases/download/v1/windows-v1.zip"
-          },
-          "assetDownloadCounts": {
-            "windows": 0
-          }
         }
       ],
       "coverArtUrl": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot/blob/main/MINIATURE.png?raw=true",
