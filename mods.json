@@ -843,7 +843,14 @@
             "windows": 0
           }
         }
-      ]
+      ],
+      "coverArtUrl": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot/blob/main/MINIATURE.png?raw=true",
+      "thumbnailArtUrl": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot/blob/main/MINIATURE.png?raw=true",
+      "perGameConfig": {
+        "jakx": {
+          "releaseDate": "2026-12-29"
+        }
+      }
     }
   },
   "texturePacks": {},
