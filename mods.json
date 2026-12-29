@@ -827,8 +827,8 @@
       ],
       "versions": [
         {
-          "version": "3",
-          "publishedDate": "2026-12-29T08:00:00Z",
+          "version": "4",
+          "publishedDate": "2026-12-29T10:00:00Z",
           "supportedGames": [
             "jakx"
           ],
@@ -837,7 +837,7 @@
             "shareVanillaSaves": false
           },
           "assets": {
-            "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot/releases/download/v3/windows-v3.zip"
+            "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot/releases/download/v4/windows-v4.zip"
           },
           "assetDownloadCounts": {
             "windows": 0
