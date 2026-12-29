@@ -31,7 +31,7 @@
           },
           "assets": {
             "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/The-First-Precursors/releases/download/v1.6/windows-v1.6.zip"
-            },
+          },
           "assetDownloadCounts": {
             "windows": 0,
             "linux": 0,
@@ -809,6 +809,41 @@
         }
       },
       "externalLink": null
+    },
+    "jak-x-on-foot": {
+      "displayName": "Jak X On Foot",
+      "description": "JAK X ON FOOT - play Jak X Combat Racing like Jak 3 ! Get out of your car anywhere and walk, run, jump, swim, ride the jet board, use Dark Jak / Light Jak with Jak 3 sounds. Save / instant resume / load anywhere, mod menu everywhere (free camera, noclip, speed, races, weather), walk inside the cutscene places. Controls are shown at launch.",
+      "authors": [
+        "Funki Delire"
+      ],
+      "tags": [
+        "gameplay-mod",
+        "exploration",
+        "powers"
+      ],
+      "websiteUrl": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot",
+      "supportedGames": [
+        "jakx"
+      ],
+      "versions": [
+        {
+          "version": "1",
+          "publishedDate": "2026-12-29T01:00:00Z",
+          "supportedGames": [
+            "jakx"
+          ],
+          "settings": {
+            "decompConfigOverride": "",
+            "shareVanillaSaves": false
+          },
+          "assets": {
+            "windows": "https://github.com/FUNKI-DELIRE-LEON-GAGIN/Jak-X-On-Foot/releases/download/v1/windows-v1.zip"
+          },
+          "assetDownloadCounts": {
+            "windows": 0
+          }
+        }
+      ]
     }
   },
   "texturePacks": {},
